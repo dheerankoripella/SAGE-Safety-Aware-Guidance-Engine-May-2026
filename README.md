@@ -3,4 +3,5 @@ Created a data driven, safety aware routing system. The dataset which was used h
 
 
 Heat Map Feature Output
-<img width="499" height="480" alt="image" src="https://github.com/user-attachments/assets/7274e04b-72a9-4988-b55f-feb15958783d" />
+<img width="518" height="467" alt="image" src="https://github.com/user-attachments/assets/f7acd766-7c94-4dbf-8bc2-faee68ec090d" />
+
