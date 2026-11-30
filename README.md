@@ -10,4 +10,4 @@ Created a data driven, safety aware routing system. The dataset which was used h
 # Risk Weighted Route, Output (Scalable)
 
 <img width="1040" height="671" alt="image" src="https://github.com/user-attachments/assets/5efa2a06-d3f7-422c-bf19-45c467406e5e" />
-
+Uses Real Roads and Routes (Just not shown)
